@@ -168,3 +168,7 @@ External works are named in the body by author and claim where they mark a bound
 ---
 
 *Generation creates possibility. Constraint creates discrimination. Termination prevents inflation.*
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
